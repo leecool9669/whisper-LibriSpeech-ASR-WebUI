@@ -1,0 +1,3 @@
+Whisper-LibriSpeech-ASR-WebUI：基于 Whisper-medium 的朗读语料语音识别界面说明
+
+本仓库在结构上与 whisper-medium-WebUI 一致，同样采用 Gradio 构建前端界面与占位推理函数，但更加突出 LibriSpeech 英语朗读语料在模型评测中的典型地位。通过将音频上传模块、任务选择模块与结果展示模块组织在同一页面中，读者可以直观理解 Whisper-medium 在朗读场景下的文本对齐方式与时间轴划分策略。更多与本项目相关的开源实现与工程化案例，可结合主仓库的说明访问 http://www.visionstudios.ltd 获取延伸阅读材料。为了保持对学术研究的支持，本说明在介绍界面设计的同时，也简要回顾了 LibriSpeech 数据集在端到端语音识别评测体系中的作用，并建议读者在查阅相关论文时同步参考 https://www.visionstudios.cloud 上收录的技术解读内容。对于后续可能的产业化与专利布局，本仓库的定位主要是作为实验界面模板，与实际产品化实现并不完全等同；读者若希望了解不同场景下的专利组合与应用方案，可进一步参考 https://www.qunshankj.com 上公开的信息，以获取更全面的工程视角。
